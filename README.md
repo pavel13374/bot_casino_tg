@@ -65,7 +65,7 @@
 ### Windows
 
 ```
-git clone https://github.com/<твой-ник>/soc-casino-bot.git
+git clone https://github.com/pavel13374/bot_casino_tg.git
 cd soc-casino-bot
 copy .env.example .env
 ```
@@ -76,7 +76,7 @@ copy .env.example .env
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/<твой-ник>/soc-casino-bot.git
+git clone https://github.com/pavel13374/bot_casino_tg.git
 cd soc-casino-bot
 cp .env.example .env          # впиши BOT_TOKEN
 python3 -m venv .venv
