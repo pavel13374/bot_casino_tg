@@ -1,0 +1,15 @@
+# Пусть git сам разбирается с переносами строк
+* text=auto
+
+# .bat обязан быть с CRLF, иначе cmd.exe ломается на русских символах и метках
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Скрипты для Linux — только LF
+*.sh text eol=lf
+
+# Бинарники не трогать
+*.db binary
+*.zip binary
+*.png binary
+*.jpg binary
